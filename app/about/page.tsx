@@ -1,6 +1,4 @@
-import Link from "next/link";
 import SubscribeForm from "@/components/SubscribeForm";
-import { ArrowRight } from "lucide-react";
 
 export const metadata = {
   title: "About — The Model",
@@ -20,32 +18,24 @@ export default function AboutPage() {
         <div className="rounded-xl border border-border bg-card p-6 mb-8">
           <div className="flex items-start gap-4">
             <div className="h-12 w-12 rounded-full bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center text-white font-bold text-lg shrink-0">
-              U
+              TM
             </div>
             <div>
-              <p className="font-semibold text-foreground">Usman Khan</p>
+              <p className="font-semibold text-foreground">Written from the operator seat</p>
               <p className="text-sm text-muted-foreground">
-                Director of Data Science & AI, Gulf States Toyota, The Friedkin Group
+                Automotive AI operator in a private distributorship and dealer support environment
               </p>
-              <Link
-                href="https://linkedin.com/in/khanusman"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-1 inline-flex items-center gap-1 text-xs text-blue-400 hover:text-blue-300 transition-colors"
-              >
-                LinkedIn <ArrowRight size={10} />
-              </Link>
             </div>
           </div>
         </div>
 
         <div className="space-y-6 text-muted-foreground leading-relaxed">
           <p className="text-foreground text-lg">
-            The Model is written from the operator seat for people who have to make enterprise AI work after the demo.
+            The Model is written for people who have to make enterprise AI work after the demo.
           </p>
 
           <p>
-            My work sits at the intersection of AI strategy, data science, dealer operations,
+            The work sits at the intersection of AI strategy, data science, dealer operations,
             marketing optimization, and enterprise delivery. The focus is simple: what actually works
             when AI has to create measurable business value inside a complex company.
           </p>
@@ -57,7 +47,7 @@ export default function AboutPage() {
           </p>
 
           <p>
-            The Model is the field brief I would want every Monday. Specific. Practical.
+            The Model is the field brief operators need every Monday. Specific. Practical.
             Written for people building AI products that need to survive real operating conditions.
           </p>
 

@@ -112,8 +112,8 @@ export default function Home() {
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="text-2xl font-bold">Written from the operator seat</h2>
           <p className="mt-4 text-muted-foreground leading-relaxed">
-            <strong className="text-foreground">Usman Khan</strong> leads data science and AI at Gulf States Toyota,
-            part of The Friedkin Group. His work spans forecasting, optimization, dealer operations,
+            The Model is written by an automotive operator working inside a private distributorship
+            and dealer support environment. The work spans forecasting, optimization, dealer operations,
             marketing intelligence, and executive decision workflows.
           </p>
           <p className="mt-3 text-muted-foreground leading-relaxed">
