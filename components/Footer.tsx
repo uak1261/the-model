@@ -10,11 +10,11 @@ export default function Footer() {
               The <span className="gradient-text">Model</span>
             </p>
             <p className="mt-2 text-sm text-muted-foreground">
-              AI that ships. Weekly.
+              Enterprise AI lessons from the operator seat.
             </p>
             <p className="mt-3 text-xs text-muted-foreground">
-              Written by Usman Khan — Director of Data Science & AI, Gulf States
-              Toyota.
+              Written from hands-on enterprise AI delivery across strategy, data science,
+              operations, and measurable business value.
             </p>
           </div>
           <div>

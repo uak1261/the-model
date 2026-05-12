@@ -3,11 +3,11 @@ import Link from "next/link";
 import { ArrowRight, Zap, BookOpen, Cpu, Link2, HelpCircle } from "lucide-react";
 
 const whatYouGet = [
-  { icon: Zap, label: "Lead story", desc: "One thing worth paying attention to this week" },
-  { icon: BookOpen, label: "Practitioner take", desc: "What it means if you're actually building and deploying AI" },
-  { icon: Cpu, label: "In the field", desc: "Real deployments, real numbers, real lessons" },
-  { icon: Link2, label: "3 links", desc: "Curated reads — each with a one-line reason why it matters" },
-  { icon: HelpCircle, label: "The question", desc: "One thing worth thinking about this week" },
+  { icon: Zap, label: "One AI pattern", desc: "A practical enterprise AI pattern worth knowing" },
+  { icon: BookOpen, label: "One failure mode", desc: "The trap that kills adoption after the demo" },
+  { icon: Cpu, label: "One field note", desc: "An implementation lesson from real operator work" },
+  { icon: Link2, label: "One framework", desc: "A reusable way to pressure-test your portfolio" },
+  { icon: HelpCircle, label: "One question", desc: "A sharp prompt for your next AI decision" },
 ];
 
 export default function Home() {
@@ -21,7 +21,7 @@ export default function Home() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-blue-400 opacity-75"></span>
               <span className="relative inline-flex h-2 w-2 rounded-full bg-blue-500"></span>
             </span>
-            Issue #1 drops April 7, 2026
+            Built for enterprise AI operators, not AI tourists
           </div>
 
           <h1 className="text-5xl font-bold tracking-tight sm:text-6xl lg:text-7xl">
@@ -29,11 +29,12 @@ export default function Home() {
             <span className="gradient-text">Model</span>
           </h1>
           <p className="mt-4 text-xl text-muted-foreground sm:text-2xl font-light">
-            AI that ships. Weekly.
+            Enterprise AI lessons from the operator seat.
           </p>
           <p className="mx-auto mt-6 max-w-2xl text-base text-muted-foreground leading-relaxed">
-            A weekly intelligence brief for enterprise AI practitioners. No hype, no vendor
-            spin — just what actually works when you&apos;re building and deploying AI at scale.
+            A weekly field brief for leaders building AI inside real companies. No hype,
+            no vendor spin, no generic playbooks. Just what works when AI has to survive
+            budget owners, business workflows, data constraints, governance, and adoption.
           </p>
 
           <div className="mx-auto mt-10 max-w-lg" id="subscribe">
@@ -50,10 +51,10 @@ export default function Home() {
         <div className="mx-auto max-w-6xl">
           <div className="mb-12 text-center">
             <h2 className="text-2xl font-bold text-foreground sm:text-3xl">
-              What&apos;s in every issue
+              What you get every week
             </h2>
             <p className="mt-3 text-muted-foreground">
-              250–350 words. Five sections. Under 5 minutes. Always useful.
+              250 to 350 words. Five sections. Under 5 minutes. Always useful.
             </p>
           </div>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
@@ -93,11 +94,11 @@ export default function Home() {
           <div className="rounded-xl border border-blue-500/20 bg-card p-8 text-center">
             <span className="text-xs font-mono text-muted-foreground">Issue #001</span>
             <h3 className="mt-2 text-xl font-bold text-foreground">
-              Coming April 7, 2026
+              Why Enterprise AI Fails After the Demo
             </h3>
             <p className="mx-auto mt-3 max-w-lg text-sm text-muted-foreground">
-              The first issue of The Model is being written right now. Subscribe to get it
-              the moment it drops.
+              The first field brief focuses on the gap between impressive prototypes
+              and operating capability. Subscribe to get the launch issue.
             </p>
             <div className="mx-auto mt-6 max-w-sm">
               <SubscribeForm compact />
@@ -109,15 +110,15 @@ export default function Home() {
       {/* Who writes this */}
       <section className="border-t border-border px-4 py-20 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
-          <h2 className="text-2xl font-bold">Written by a practitioner, for practitioners</h2>
+          <h2 className="text-2xl font-bold">Written from the operator seat</h2>
           <p className="mt-4 text-muted-foreground leading-relaxed">
-            <strong className="text-foreground">Usman Khan</strong> is Director of Data Science & AI at Gulf States Toyota,
-            part of The Friedkin Group — one of the largest private companies in the US. He leads AI deployment
-            across a network of 156 Toyota dealerships, building models that actually ship to production.
+            <strong className="text-foreground">Usman Khan</strong> leads data science and AI at Gulf States Toyota,
+            part of The Friedkin Group. His work spans forecasting, optimization, dealer operations,
+            marketing intelligence, and executive decision workflows.
           </p>
           <p className="mt-3 text-muted-foreground leading-relaxed">
-            The Model is what he wishes existed when he started: practitioner-level signal with no vendor agenda,
-            no thought-leadership fluff, and no AI content written by someone who&apos;s never deployed a model.
+            The Model is for practitioners who need AI to create measurable business value inside
+            complex companies, not just look good in a demo.
           </p>
           <Link
             href="/about"

@@ -7,22 +7,22 @@ import Footer from "@/components/Footer";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "The Model — AI that ships. Weekly.",
+  title: "The Model — Enterprise AI lessons from the operator seat",
   description:
-    "A weekly intelligence brief for enterprise AI practitioners. No hype, no vendor spin — just what actually works when you're building and deploying AI at scale.",
+    "A weekly field brief for leaders building AI inside real companies. No hype, no vendor spin, no generic playbooks.",
   metadataBase: new URL("https://the-model.ai"),
   openGraph: {
-    title: "The Model — AI that ships. Weekly.",
+    title: "The Model — Enterprise AI lessons from the operator seat",
     description:
-      "Weekly AI signal for practitioners who build, not just talk.",
+      "Weekly enterprise AI signal for operators turning models, workflows, governance, and adoption into business value.",
     url: "https://the-model.ai",
     siteName: "The Model",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "The Model — AI that ships. Weekly.",
-    description: "Weekly AI signal for practitioners who build, not just talk.",
+    title: "The Model — Enterprise AI lessons from the operator seat",
+    description: "Weekly enterprise AI signal for operators building inside real companies.",
   },
 };
 

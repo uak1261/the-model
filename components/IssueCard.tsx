@@ -10,6 +10,8 @@ export type Issue = {
 };
 
 export default function IssueCard({ issue }: { issue: Issue }) {
+  const isPreview = issue.slug === "#";
+
   return (
     <div className="card-hover group rounded-xl border border-border bg-card p-6">
       <div className="flex items-center justify-between mb-3">
@@ -37,10 +39,10 @@ export default function IssueCard({ issue }: { issue: Issue }) {
         </div>
       )}
       <Link
-        href={`/newsletter/${issue.slug}`}
+        href={isPreview ? "/#subscribe" : `/newsletter/${issue.slug}`}
         className="mt-4 inline-flex items-center gap-1 text-sm text-blue-400 hover:text-blue-300 transition-colors"
       >
-        Read issue →
+        {isPreview ? "Get notified →" : "Read issue →"}
       </Link>
     </div>
   );

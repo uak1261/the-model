@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 
 export const metadata = {
   title: "About — The Model",
-  description: "The Model is written by Usman Khan, Director of Data Science & AI at Gulf States Toyota.",
+  description: "The Model is written from the operator seat for enterprise AI practitioners.",
 };
 
 export default function AboutPage() {
@@ -25,7 +25,7 @@ export default function AboutPage() {
             <div>
               <p className="font-semibold text-foreground">Usman Khan</p>
               <p className="text-sm text-muted-foreground">
-                Director of Data Science & AI — Gulf States Toyota, The Friedkin Group
+                Director of Data Science & AI, Gulf States Toyota, The Friedkin Group
               </p>
               <Link
                 href="https://linkedin.com/in/khanusman"
@@ -41,25 +41,24 @@ export default function AboutPage() {
 
         <div className="space-y-6 text-muted-foreground leading-relaxed">
           <p className="text-foreground text-lg">
-            The Model exists because most AI content is written by people who have never shipped a model to production.
+            The Model is written from the operator seat for people who have to make enterprise AI work after the demo.
           </p>
 
           <p>
-            I lead data science and AI at Gulf States Toyota — Toyota&apos;s distributor for Texas, Louisiana,
-            Mississippi, Arkansas, and Oklahoma, serving 156 dealerships. My team builds and deploys AI across
-            the entire value chain: vehicle assignment models, supply-demand forecasting, dealer operations analytics,
-            marketing spend optimization.
+            My work sits at the intersection of AI strategy, data science, dealer operations,
+            marketing optimization, and enterprise delivery. The focus is simple: what actually works
+            when AI has to create measurable business value inside a complex company.
           </p>
 
           <p>
-            When I look for signal on what&apos;s actually happening in enterprise AI — not demos, not press releases,
-            not vendor case studies — I struggle to find it. Most newsletters are either too academic, too hype-driven,
-            or written from the outside looking in.
+            Most AI content treats the model as the center of the story. In enterprise work,
+            the harder questions are usually around workflow, ownership, governance, data readiness,
+            adoption, and whether the business can operate the thing once the demo is over.
           </p>
 
           <p>
-            The Model is what I&apos;d want to read every Monday. Practitioner-level. Specific. No agenda except
-            getting it right.
+            The Model is the field brief I would want every Monday. Specific. Practical.
+            Written for people building AI products that need to survive real operating conditions.
           </p>
 
           <div className="rounded-xl border border-border bg-secondary/50 p-6 not-prose">
@@ -75,11 +74,11 @@ export default function AboutPage() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-red-400 mt-0.5">✗</span>
-                Thought leadership from someone who&apos;s never deployed a model
+                Thought leadership from someone outside the work
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-red-400 mt-0.5">✗</span>
-                Daily noise — it&apos;s weekly, by design
+                Daily noise. It is weekly by design
               </li>
             </ul>
           </div>
@@ -89,15 +88,15 @@ export default function AboutPage() {
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li className="flex items-start gap-2">
                 <span className="text-blue-400 mt-0.5">✓</span>
-                One issue, every Monday — 5 minutes max
+                One issue, every Monday, under 5 minutes
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-blue-400 mt-0.5">✓</span>
-                Sourced from what&apos;s actually happening in production
+                Focused on workflow, adoption, governance, and measurable value
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-blue-400 mt-0.5">✓</span>
-                Written for directors, VPs, and leads actually deploying AI
+                Written for directors, VPs, product owners, and technical leads deploying AI
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-blue-400 mt-0.5">✓</span>
