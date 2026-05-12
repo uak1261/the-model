@@ -21,7 +21,7 @@ export default function AboutPage() {
               TM
             </div>
             <div>
-              <p className="font-semibold text-foreground">Written from the operator seat</p>
+              <p className="font-semibold text-foreground">Usman Khan</p>
               <p className="text-sm text-muted-foreground">
                 Automotive AI operator in a private distributorship and dealer support environment
               </p>
